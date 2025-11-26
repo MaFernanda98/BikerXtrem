@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nombre": "Casco Integral MT Thunder",
+    "descripcion": "Casco integral de alta protección con visera antirrayaduras y sistema de ventilación avanzado.",
+    "precio": 129.99,
+    "stock": 15,
+    "categoria": "Cascos",
+    "imagen": "https://placehold.co/300x300/png?text=Casco+MT+Thunder",
+    "destacado": true
+  },
+  {
+    "id": 2,
+    "nombre": "Chaqueta Alpinestars T-GP Plus R V3",
+    "descripcion": "Chaqueta de moto con protecciones en hombros y codos, fabricada en material textil resistente a la abrasión.",
+    "precio": 249.99,
+    "stock": 8,
+    "categoria": "Ropa",
+    "imagen": "https://placehold.co/300x300/png?text=Chaqueta+Alpinestars",
+    "destacado": true
+  },
+  {
+    "id": 3,
+    "nombre": "Guantes Dainese Carbon 3",
+    "descripcion": "Guantes deportivos con protecciones de carbono en los nudillos y refuerzos en palma.",
+    "precio": 89.99,
+    "stock": 20,
+    "categoria": "Guantes",
+    "imagen": "https://placehold.co/300x300/png?text=Guantes+Dainese",
+    "destacado": false
+  },
+  {
+    "id": 4,
+    "nombre": "Botas TCX RT-Race",
+    "descripcion": "Botas deportivas de caña alta con protecciones en tobillo y espinilla, suela antideslizante.",
+    "precio": 179.99,
+    "stock": 12,
+    "categoria": "Calzado",
+    "imagen": "https://placehold.co/300x300/png?text=Botas+TCX",
+    "destacado": true
+  },
+  {
+    "id": 5,
+    "nombre": "Intercomunicador Cardo Packtalk Bold",
+    "descripcion": "Sistema de comunicación con tecnología DMC, conectividad Bluetooth y autonomía de 13 horas.",
+    "precio": 329.99,
+    "stock": 6,
+    "categoria": "Accesorios",
+    "imagen": "https://placehold.co/300x300/png?text=Intercomunicador+Cardo",
+    "destacado": false
+  },
+  {
+    "id": 6,
+    "nombre": "Pantalones Revit Sand 4",
+    "descripcion": "Pantalones de moto para todo tipo de clima con protecciones en rodillas y cadera.",
+    "precio": 199.99,
+    "stock": 10,
+    "categoria": "Ropa",
+    "imagen": "https://placehold.co/300x300/png?text=Pantalones+Revit",
+    "destacado": false
+  }
+]

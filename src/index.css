@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset y configuración base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: #2c3e50;
+  background-color: #f8fafc;
+}
+
+/* Bootstrap color overrides - AZUL MARINO SERIO */
+:root {
+  --bs-primary: #0d47a1;
+  --bs-primary-rgb: 13, 71, 161;
+  --bs-secondary: #01579b;
+  --bs-secondary-rgb: 1, 87, 155;
+  --bs-info: #0277bd;
+  --bs-info-rgb: 2, 119, 189;
+  --bs-success: #0288d1;
+  --bs-success-rgb: 2, 136, 209;
+}
+
+/* Botones AZUL MARINO sólidos */
+.btn-primary {
+  background-color: #0d47a1 !important;
+  border-color: #0d47a1 !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.btn-primary:hover {
+  background-color: #0a3d91 !important;
+  border-color: #0a3d91 !important;
+  box-shadow: 0 0.5rem 1rem rgba(13, 71, 161, 0.3) !important;
+}
+
+.btn-info {
+  background-color: #0277bd !important;
+  border-color: #0277bd !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.btn-info:hover {
+  background-color: #01579b !important;
+  border-color: #01579b !important;
+  box-shadow: 0 0.5rem 1rem rgba(2, 119, 189, 0.3) !important;
+}
+
+.btn-secondary {
+  background-color: #01579b !important;
+  border-color: #01579b !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.btn-secondary:hover {
+  background-color: #014a7f !important;
+  border-color: #014a7f !important;
+}
+
+.btn-outline-primary {
+  border-color: #0d47a1 !important;
+  color: #0d47a1 !important;
+  border-width: 2px !important;
+  font-weight: 600 !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d47a1 !important;
+  border-color: #0d47a1 !important;
+  color: white !important;
+  box-shadow: 0 0.5rem 1rem rgba(13, 71, 161, 0.3) !important;
+}
+
+/* Colores de texto - AZUL MARINO */
+.text-primary {
+  color: #0d47a1 !important;
+}
+
+.text-info {
+  color: #0277bd !important;
+}
+
+.text-secondary {
+  color: #01579b !important;
+}
+
+/* Borders - AZUL MARINO */
+.border-primary {
+  border-color: #0d47a1 !important;
+}
+
+.border-info {
+  border-color: #0277bd !important;
+}
+
+.border-secondary {
+  border-color: #01579b !important;
+}
+
+/* Badges - AZUL MARINO */
+.bg-primary {
+  background-color: #0d47a1 !important;
+}
+
+.bg-info {
+  background-color: #0277bd !important;
+}
+
+.bg-secondary {
+  background-color: #01579b !important;
+}
+
+/* Input groups */
+.input-group-text.bg-primary {
+  background-color: #0d47a1 !important;
+  border-color: #0d47a1 !important;
+}
+
+/* Cards */
+.card.border-primary {
+  border-color: #0d47a1 !important;
+}
+
+.card.border-info {
+  border-color: #0277bd !important;
+}
+
+.card.border-secondary {
+  border-color: #01579b !important;
+}
+
+/* Cards hover effect */
+.hover-shadow {
+  transition: all 0.3s ease;
+}
+
+.hover-shadow:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+}
+
+/* Animaciones personalizadas */
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.5s ease-out;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1976d2;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1565c0;
+}
+
+/* Utilidades personalizadas */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
